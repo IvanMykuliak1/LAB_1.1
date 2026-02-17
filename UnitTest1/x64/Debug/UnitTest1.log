@@ -1,0 +1,8 @@
+﻿  UnitTest1.cpp
+C:\Users\imyku\Desktop\Student\Visual2026\lab_1.1\lab_1.1\Number.cpp(18,17): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\imyku\Desktop\Student\Visual2026\lab_1.1\lab_1.1\Number.cpp(21,17): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+  UnitTest1.vcxproj -> C:\Users\imyku\Desktop\Student\Visual2026\lab_1.1\x64\Debug\UnitTest1.dll
